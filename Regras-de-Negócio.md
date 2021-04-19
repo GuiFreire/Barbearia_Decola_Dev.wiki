@@ -1,7 +1,7 @@
 Regras de Negócio:
 
 Usuário:
-- Usuário tipo1 = Cliente , tipo2 = Funcionário;
+- Usuário tipo 1 = Cliente, tipo 2 = Funcionário;
 - Apenas funcionários podem cadastrar outros funcionários;
 - Só será disponibilizado um acesso por CPF;
 - Só serão aceitos CPFs válidos;
